@@ -9,6 +9,10 @@
     { "id": 2, "body": "some comment", "postId": 1 }
   ],
   "profile": {
-    "name": "typicode"
-  }
+    "name": "mfarhananis/typicode"
+  },
+  "produkts": [
+     { "id": 1, "name"="Hausrat", "coverages": ["hrCoverage1", "hrCoverage2", "hrCoverage3"] },
+     { "id": 2, "name"="Marine", "coverages": ["mCoverage1", "mCoverage2"] }
+  ]
 }
