@@ -1,18 +1,21 @@
-{
-  "posts": [
-    { "id": 1, "title": "Post 1" },
-    { "id": 2, "title": "Post 2" },
-    { "id": 3, "title": "Post 3" }
-  ],
-  "comments": [
-    { "id": 1, "body": "some comment", "postId": 1 },
-    { "id": 2, "body": "some comment", "postId": 1 }
-  ],
-  "profile": {
-    "name": "mfarhananis/typicode"
+"produkts": [
+  {
+    "id": 1,
+    "name": "Hausrat",
+    "pricing-service": "basic",
+    "coverages": [
+      { "name": "hrCoverage1" },
+      { "name": "hrCoverage2" },
+      { "name": "hrCoverage3" }
+    ]
   },
-  "produkts": [
-     { "id": 1, "name":"Hausrat", "pricing-service":"basic", "coverages": [{"name": "hrCoverage1"}, {"name": "hrCoverage2"}, {"name": "hrCoverage3"}] },
-     { "id": 2, "name":"Marine", "pricing-service":"hx", "coverages": [{"name": "mCoverage1"}, {"name": "mCoverage2"}] }
-  ]
-}
+  {
+    "id": 2,
+    "name": "Marine",
+    "pricing-service": "hx",
+    "coverages": [
+      { "name": "mCoverage1" },
+      { "name": "mCoverage2" }
+    ]
+  }
+]
