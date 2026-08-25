@@ -5,9 +5,9 @@
       "name": "Hausrat",
       "pricing-service": "basic",
       "coverages": [
-        { "name": "hrCoverage1" },
-        { "name": "hrCoverage2" },
-        { "name": "hrCoverage3" }
+        { "name": "hrCoverage1", "coverageKindId": "basic-hausrat" },
+        { "name": "hrCoverage2", "coverageKindId": "basic-hausrat" },
+        { "name": "hrCoverage3", "coverageKindId": "basic-hausrat" }
       ]
     },
     {
@@ -15,8 +15,8 @@
       "name": "Marine",
       "pricing-service": "hx",
       "coverages": [
-        { "name": "mCoverage1" },
-        { "name": "mCoverage2" }
+        { "name": "mCoverage1", "coverageKindId": "basic-hausrat" },
+        { "name": "mCoverage2", "coverageKindId": "basic-hausrat" }
       ]
     }
   ]
