@@ -1,21 +1,23 @@
-"produkts": [
-  {
-    "id": 1,
-    "name": "Hausrat",
-    "pricing-service": "basic",
-    "coverages": [
-      { "name": "hrCoverage1" },
-      { "name": "hrCoverage2" },
-      { "name": "hrCoverage3" }
-    ]
-  },
-  {
-    "id": 2,
-    "name": "Marine",
-    "pricing-service": "hx",
-    "coverages": [
-      { "name": "mCoverage1" },
-      { "name": "mCoverage2" }
-    ]
-  }
-]
+{
+  "produkts": [
+    {
+      "id": 1,
+      "name": "Hausrat",
+      "pricing-service": "basic",
+      "coverages": [
+        { "name": "hrCoverage1" },
+        { "name": "hrCoverage2" },
+        { "name": "hrCoverage3" }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Marine",
+      "pricing-service": "hx",
+      "coverages": [
+        { "name": "mCoverage1" },
+        { "name": "mCoverage2" }
+      ]
+    }
+  ]
+}
