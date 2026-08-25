@@ -6,8 +6,8 @@
       "pricing-service": "basic",
       "coverages": [
         { "name": "hrCoverage1", "coverageKindId": "basic-hausrat" },
-        { "name": "hrCoverage2", "coverageKindId": "basic-hausrat" },
-        { "name": "hrCoverage3", "coverageKindId": "basic-hausrat" }
+        { "name": "hrCoverage2", "coverageKindId": "extra-hausrat" },
+        { "name": "hrCoverage3", "coverageKindId": "simple-hausrat" }
       ]
     },
     {
@@ -16,7 +16,7 @@
       "pricing-service": "hx",
       "coverages": [
         { "name": "mCoverage1", "coverageKindId": "basic-hausrat" },
-        { "name": "mCoverage2", "coverageKindId": "basic-hausrat" }
+        { "name": "mCoverage2", "coverageKindId": "extra-hausrat" }
       ]
     }
   ]
