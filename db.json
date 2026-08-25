@@ -12,7 +12,7 @@
     "name": "mfarhananis/typicode"
   },
   "produkts": [
-     { "id": 1, "name":"Hausrat", "pricing-service":"basic", "coverages": ["hrCoverage1", "hrCoverage2", "hrCoverage3"] },
-     { "id": 2, "name":"Marine", "pricing-service":"hx", "coverages": ["mCoverage1", "mCoverage2"] }
+     { "id": 1, "name":"Hausrat", "pricing-service":"basic", "coverages": [{"name": "hrCoverage1"}, {"name": "hrCoverage2"}, {"name": "hrCoverage3"}] },
+     { "id": 2, "name":"Marine", "pricing-service":"hx", "coverages": [{"name": "mCoverage1"}, {"name": "mCoverage2"} }
   ]
 }
